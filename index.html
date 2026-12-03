@@ -426,6 +426,7 @@
     else if (!$('name').value.trim()) err = 'Please enter your name.';
     else if (!(digits.length === 10 || (digits.length === 11 && digits.charAt(0) === '1'))) err = 'Please enter a valid US mobile number.';
     else if (!/^\d{5}$/.test($('zip').value.trim())) err = 'Please enter a 5-digit ZIP code.';
+    else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('email').value.trim())) err = 'Please enter your email so we can send your estimate.';
     else if (!$('timeline').value) err = 'Choose when you want to start.';
     $('err').textContent = err;
     if (err) return;
@@ -477,7 +478,7 @@
           $('resultSub').textContent = 'Here is your estimate, ' + payload.full_name.split(' ')[0] + '.';
           $('resultNext').textContent = payload.consent_sms
             ? "We'll text you shortly to book your free 15-minute backyard consultation."
-            : "We'll email you shortly to book your free 15-minute backyard consultation.";
+            : "We just emailed you a copy. Reply to it with a few times that work, and we'll book your free 15-minute backyard consultation.";
         }
         window.scrollTo({ top: $('estimate').offsetTop - 70, behavior: 'smooth' });
       })
