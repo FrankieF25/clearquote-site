@@ -477,7 +477,7 @@
         } else {
           $('resultSub').textContent = 'Here is your estimate, ' + payload.full_name.split(' ')[0] + '.';
           $('resultNext').textContent = payload.consent_sms
-            ? "We'll text you shortly to book your free 15-minute backyard consultation."
+            ? "We just emailed you a copy and will text you shortly to book your free 15-minute backyard consultation."
             : "We just emailed you a copy. Reply to it with a few times that work, and we'll book your free 15-minute backyard consultation.";
         }
         window.scrollTo({ top: $('estimate').offsetTop - 70, behavior: 'smooth' });
