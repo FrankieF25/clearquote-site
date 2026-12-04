@@ -8,7 +8,8 @@
 <meta name="theme-color" content="#f8f6f1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.jpg">
 <style>
   :root {
     --ink: #0f1f2a; --ink-2: #44545e; --ink-3: #5a6972;
@@ -17,7 +18,7 @@
     --sun: #f0b03a; --danger: #b3261e; --ok: #1f7a4d;
     --r-sm: 8px; --r-md: 14px; --r-lg: 22px;
     --shadow: 0 24px 60px -32px rgba(15,31,42,.35);
-    --display: Fraunces, Georgia, serif; --text: Inter, system-ui, -apple-system, sans-serif;
+    --display: Inter, system-ui, -apple-system, sans-serif; --text: Inter, system-ui, -apple-system, sans-serif;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 80px; }
@@ -44,7 +45,7 @@
   /* Nav */
   header.top { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
   header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-  .logo { display: inline-block; white-space: nowrap; font: 700 21px var(--display); letter-spacing: -.3px; color: var(--ink); text-decoration: none; }
+  .logo { display: inline-block; white-space: nowrap; font: 800 21px var(--display); letter-spacing: -.04em; color: var(--ink); text-decoration: none; }
   .logo span { color: var(--water); }
   .nav-links { display: flex; align-items: center; gap: 28px; }
   .nav-links a.l { color: var(--ink-2); text-decoration: none; font-weight: 500; font-size: 15px; }
@@ -52,10 +53,10 @@
 
   /* Type */
   .eyebrow { font: 600 13px var(--text); letter-spacing: .08em; text-transform: uppercase; color: var(--water-dark); margin: 0 0 16px; }
-  h1, h2, h3 { font-family: var(--display); font-weight: 700; color: var(--ink); }
-  h1 { font-size: clamp(40px, 5.6vw, 64px); line-height: 1.02; letter-spacing: -1.2px; margin: 0 0 22px; }
-  h1 em { font-style: italic; font-weight: 600; color: var(--water); }
-  h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.08; letter-spacing: -.6px; margin: 0 0 14px; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 800; color: var(--ink); letter-spacing: -.03em; }
+  h1 { font-size: clamp(42px, 6.4vw, 76px); line-height: 1; letter-spacing: -.04em; margin: 0 0 22px; }
+  h1 em { font-style: normal; color: var(--sun); }
+  h2 { font-size: clamp(32px, 4vw, 48px); line-height: 1.04; margin: 0 0 14px; }
   h3 { font-size: 22px; line-height: 1.2; margin: 0 0 8px; }
   .lede { font-size: 20px; line-height: 1.5; color: var(--ink-2); max-width: 34ch; margin: 0; }
   .sub { color: var(--ink-2); margin: 0; max-width: 60ch; }
@@ -64,24 +65,37 @@
   .sec-head { margin-bottom: 44px; max-width: 680px; }
 
   /* Hero */
-  .hero { padding: 72px 0 64px; }
-  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
+  .hero { position: relative; padding: 0; min-height: min(86vh, 760px); display: flex; align-items: flex-end; color: #fff; background: #0f1f2a url(img/hero.jpg) center 60%/cover no-repeat; }
+  .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,22,30,.82) 0%, rgba(10,22,30,.55) 45%, rgba(10,22,30,.08) 80%), linear-gradient(0deg, rgba(10,22,30,.55) 0%, rgba(10,22,30,0) 45%); }
+  .hero .wrap { position: relative; width: 100%; padding-top: 96px; padding-bottom: 88px; }
+  .hero h1 { color: #fff; max-width: 13ch; }
+  .hero .eyebrow { color: #cfe7e8; }
+  .hero .lede { color: #e6edef; max-width: 40ch; }
+  .hero .quiet { color: #fff; }
   .hero-cta { margin-top: 32px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
-  .sheet { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 30px 30px 24px; box-shadow: var(--shadow); }
-  .sheet-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 12px; margin-bottom: 6px; }
-  .sheet-head b { font: 700 20px var(--display); }
-  .sheet-head span { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
-  .row { display: flex; align-items: baseline; gap: 10px; padding: 13px 0; }
-  .row .n { font-weight: 500; }
-  .row .n small { display: block; font-size: 13px; color: var(--ink-3); font-weight: 400; }
+  .ai-tag { position: absolute; right: 16px; bottom: 12px; font-size: 12px; color: rgba(255,255,255,.8); background: rgba(10,22,30,.45); padding: 4px 10px; border-radius: 999px; }
   .row .dots { flex: 1; border-bottom: 2px dotted #cfd2c8; transform: translateY(-5px); min-width: 20px; }
-  .row .p { font: 700 22px var(--display); }
-  .sheet .fine { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
 
-  /* Trust strip */
-  .strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--card); }
-  .strip ul { list-style: none; margin: 0 auto; padding: 18px 24px; max-width: 1160px; display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: space-between; }
-  .strip li { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: var(--ink-2); }
+  /* Stat band */
+  .stats { background: var(--ink); color: #fff; }
+  .stats ul { list-style: none; margin: 0 auto; padding: 36px 24px; max-width: 1160px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .stats .k { display: block; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #a9bcc3; margin-bottom: 6px; }
+  .stats b { display: block; font: 800 34px/1.1 var(--display); letter-spacing: -.03em; }
+  .stats b em { font-style: normal; color: var(--sun); }
+  .stats span.d { font-size: 15px; color: #c4d2d7; }
+
+  /* Size cards */
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; display: flex; flex-direction: column; }
+  .card .ph { aspect-ratio: 4/3; background: #dfe3dc center/cover no-repeat; }
+  .card .bd { padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .card .nm { font-size: 14px; font-weight: 600; color: var(--ink-3); text-transform: uppercase; letter-spacing: .08em; }
+  .card .big { font: 800 28px/1.1 var(--display); letter-spacing: -.03em; }
+  .card .big small { font: 500 14px var(--text); color: var(--ink-3); letter-spacing: 0; }
+  .card .sz { color: var(--ink-2); font-size: 15px; }
+  .card .btn { margin-top: 14px; align-self: flex-start; }
+  .cards-note { margin: 18px 0 0; }
+
   .ico { width: 20px; height: 20px; flex: none; stroke: var(--water); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 
   /* Estimator */
@@ -89,7 +103,7 @@
   .est { display: grid; grid-template-columns: 1fr 360px; gap: 40px; align-items: start; }
   .step { padding: 32px 0; border-top: 1px solid var(--line); }
   .step:first-child { border-top: 0; padding-top: 0; }
-  .step-title { display: flex; align-items: center; gap: 12px; font: 700 20px var(--display); margin: 0 0 18px; }
+  .step-title { display: flex; align-items: center; gap: 12px; font: 700 20px var(--display); letter-spacing: -.02em; margin: 0 0 18px; }
   .step-num { width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid var(--water); color: var(--water-dark); display: grid; place-items: center; font: 600 14px var(--text); flex: none; }
   .seg { display: inline-flex; background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 4px; flex-wrap: wrap; }
   .seg button { min-height: 42px; border: 0; background: transparent; font: 600 15px var(--text); padding: 8px 18px; border-radius: 999px; cursor: pointer; color: var(--ink-2); }
@@ -104,7 +118,7 @@
   .opt[aria-pressed="true"]::after { content: ""; position: absolute; top: 12px; right: 12px; width: 18px; height: 18px; border-radius: 50%; background: var(--water) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/12px no-repeat; }
   .opt .name { font-weight: 600; font-size: 16px; padding-right: 22px; }
   .opt .size { font-size: 13px; color: var(--ink-3); }
-  .opt .amt { font: 700 20px var(--display); margin-top: 8px; }
+  .opt .amt { font: 800 20px var(--display); letter-spacing: -.02em; margin-top: 8px; }
   .opt .amt small { font: 500 12px var(--text); color: var(--ink-3); margin-right: 3px; }
 
   .plan { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md); padding: 14px; text-align: center; }
@@ -136,7 +150,7 @@
 
   .summary { position: sticky; top: 92px; background: var(--ink); color: #fff; border-radius: var(--r-lg); padding: 28px; box-shadow: var(--shadow); }
   .summary .k { margin: 0; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: #a9bcc3; }
-  .summary .total { font: 700 52px/1.05 var(--display); margin: 8px 0 2px; letter-spacing: -1px; }
+  .summary .total { font: 800 52px/1.05 var(--display); margin: 8px 0 2px; letter-spacing: -.04em; }
   .summary .plus { color: #a9bcc3; font-size: 14px; }
   .summary ul { list-style: none; padding: 0; margin: 20px 0; border-top: 1px solid rgba(255,255,255,.14); }
   .summary li { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,.14); font-size: 15px; }
@@ -197,7 +211,9 @@
   footer p { margin: 0; }
 
   @media (max-width: 980px) {
-    .hero .wrap, .est, .spec, .faq .wrap, footer .cols { grid-template-columns: 1fr; gap: 40px; }
+    .est, .spec, .faq .wrap, footer .cols { grid-template-columns: 1fr; gap: 40px; }
+    .cards { grid-template-columns: 1fr 1fr; }
+    .stats ul { grid-template-columns: 1fr 1fr; }
     .summary { position: static; }
     .timeline { grid-template-columns: 1fr 1fr; gap: 40px 32px; }
     .timeline::before { display: none; }
@@ -207,7 +223,11 @@
     body { font-size: 16px; }
     section { padding: 64px 0; }
     .wrap { padding: 0 20px; }
-    .hero { padding: 40px 0 48px; }
+    .hero { min-height: 620px; background-position: 62% center; }
+    .hero::before { background: linear-gradient(0deg, rgba(10,22,30,.9) 0%, rgba(10,22,30,.6) 55%, rgba(10,22,30,.25) 100%); }
+    .hero .wrap { padding-top: 64px; padding-bottom: 56px; }
+    .cards { grid-template-columns: 1fr; }
+    .stats b { font-size: 28px; }
     .nav-links a.l { display: none; }
     .sizes { grid-template-columns: 1fr; }
     .plan { order: -1; max-width: 340px; }
@@ -216,7 +236,6 @@
     .spec .item { grid-template-columns: 1fr; gap: 4px; }
     .sheet { padding: 22px 20px 18px; }
     .close .box { padding: 36px 24px; }
-    .strip ul { justify-content: flex-start; padding: 16px 20px; }
     .mbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--ink); color: #fff; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); align-items: center; justify-content: space-between; gap: 12px; transform: translateY(110%); transition: transform .2s; }
     .mbar.show { transform: none; }
     .mbar .v { font: 700 24px var(--display); }
@@ -242,6 +261,7 @@
   <div class="wrap">
     <a class="logo" href="#top" aria-label="ClearQuote Home, back to top">Clear<span>Quote</span>&nbsp;Home</a>
     <nav class="nav-links" aria-label="Main">
+      <a class="l" href="#sizes">Sizes</a>
       <a class="l" href="#how">How it works</a>
       <a class="l" href="#spec">What's included</a>
       <a class="l" href="#faq">FAQ</a>
@@ -251,33 +271,39 @@
 </header>
 
 <main id="top">
-<section class="hero">
+<section class="hero" aria-label="Introduction">
   <div class="wrap">
-    <div>
-      <p class="eyebrow">Modern concrete pools · Southern California</p>
-      <h1>See what a pool <em>actually costs</em>, before anyone calls you.</h1>
-      <p class="lede">Pick a size and the upgrades you want. You'll see the builder's published starting price in about a minute. When you're ready, we'll book a free backyard review with a licensed builder.</p>
-      <div class="hero-cta">
-        <a class="btn" href="#estimate">Build my estimate <svg class="ico" style="stroke:#fff" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="quiet" href="#how">How it works</a>
-      </div>
-    </div>
-    <div class="sheet" aria-live="polite">
-      <div class="sheet-head"><b>Starting prices</b><span>Published by the builder</span></div>
-      <div id="heroPrices"><p class="fine">Loading current prices…</p></div>
-      <p class="fine">Plus permits. Your final price is confirmed by the builder after a free site review.</p>
+    <p class="eyebrow">Modern concrete pools · Southern California</p>
+    <h1>See what a pool <em>actually costs.</em></h1>
+    <p class="lede">Real published prices from a licensed builder, before anyone calls you. Pick a size and upgrades, see your number in about a minute, then book a free backyard review when you're ready.</p>
+    <div class="hero-cta">
+      <a class="btn sun" href="#estimate">Build my estimate <svg class="ico" style="stroke:var(--ink)" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="quiet" href="#sizes">See sizes and prices</a>
     </div>
   </div>
+  <span class="ai-tag">AI-generated illustration</span>
 </section>
 
-<div class="strip">
+<div class="stats">
   <ul>
-    <li><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg>Builder's published pricing</li>
-    <li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>Licensed CA contractor · Lic #1149959</li>
-    <li><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg>Free 15-minute site review</li>
-    <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Serving Southern California</li>
+    <li><span class="k">Pricing</span><b>From <em id="statFrom">$58K</em></b><span class="d">Builder's published starting price</span></li>
+    <li><span class="k">Build time</span><b>~6 <em>weeks</em></b><span class="d">Typical construction after permits</span></li>
+    <li><span class="k">Next step</span><b>Free <em>15 min</em></b><span class="d">Backyard site review</span></li>
+    <li><span class="k">Builder</span><b>Licensed</b><span class="d">CA contractor · Lic #1149959</span></li>
   </ul>
 </div>
+
+<section id="sizes" aria-labelledby="sizesH">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Most popular sizes</p>
+      <h2 id="sizesH">Four sizes. Real starting prices.</h2>
+      <p class="sub">Every size comes with the same premium finishes. Pick one to start your estimate.</p>
+    </div>
+    <div class="cards" id="sizeCards"><p class="fine">Loading current prices…</p></div>
+    <p class="fine cards-note">Photos are AI-generated illustrations of the style, not photos of completed projects. Prices are the builder's published starting prices, plus permits.</p>
+  </div>
+</section>
 
 <section id="estimate" aria-labelledby="estH">
   <div class="wrap">
@@ -547,13 +573,24 @@
   }
 
   function renderPrices() {
-    var hero = '';
+    var IMG = { TIER_SMALL: 'img/plunge.jpg', TIER_MEDIUM: 'img/classic.jpg', TIER_LARGE: 'img/family.jpg', TIER_XL: 'img/resort.jpg' };
+    var cards = '', lo = 0;
     state.tiers.forEach(function (t) {
       if (!t.price) return;
+      if (!lo || t.price < lo) lo = t.price;
       var s = sizeOf(t.label);
-      hero += '<div class="row"><span class="n">' + esc(s.name) + '<small>' + esc(s.size) + '</small></span><span class="dots" aria-hidden="true"></span><span class="p num">' + money(t.price) + '</span></div>';
+      cards += '<article class="card"><div class="ph" role="img" aria-label="Illustration of a ' + esc(s.size) + ' modern pool" style="background-image:url(' + (IMG[t.code] || 'img/classic.jpg') + ')"></div>' +
+        '<div class="bd"><span class="nm">' + esc(s.name) + '</span><span class="big num"><small>from </small>' + money(t.price) + '</span><span class="sz">' + esc(s.size) + '</span>' +
+        '<button type="button" class="btn secondary pick" data-code="' + esc(t.code) + '">Price this size</button></div></article>';
     });
-    $('heroPrices').innerHTML = hero;
+    $('sizeCards').innerHTML = cards;
+    if (lo) $('statFrom').textContent = '$' + Math.round(lo / 1000) + 'K';
+    all('.pick').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var el = document.querySelector('.tier[data-code="' + b.getAttribute('data-code') + '"]');
+        if (el) { el.click(); $('estimate').scrollIntoView(); el.focus({ preventScroll: true }); }
+      });
+    });
 
     var tiers = '';
     state.tiers.forEach(function (t) {
@@ -647,7 +684,7 @@
     .then(function (r) { if (!r.ok) throw new Error('bad'); return r.json(); })
     .then(function (d) { state.tiers = d.tiers || []; state.addonList = d.addons || []; renderPrices(); update(); })
     .catch(function () {
-      $('heroPrices').innerHTML = '<p class="fine">Prices are updating. Submit your details and we\'ll send your estimate.</p>';
+      $('sizeCards').innerHTML = '<p class="fine">Prices are updating. Start an estimate below and we\'ll send your numbers.</p>';
       $('tiers').innerHTML = '<p class="fine">Sizes couldn\'t load right now. Please refresh in a moment.</p>';
     });
 
