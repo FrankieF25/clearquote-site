@@ -5,213 +5,344 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ClearQuote Pools | What a modern concrete pool really costs in SoCal</title>
 <meta name="description" content="See the real starting price of a modern concrete pool in Southern California in 60 seconds. No sales call needed. ClearQuote Home matches you with a licensed builder.">
+<meta name="theme-color" content="#f8f6f1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #0f1f2a;
-    --ink-soft: #4a5b66;
-    --line: #dfe6ea;
-    --bg: #f7f5f0;
-    --card: #ffffff;
-    --water: #0e7c86;
-    --water-dark: #0a5b63;
-    --water-tint: #e3f3f4;
-    --sun: #f2b33d;
-    --danger: #b3261e;
-    --radius: 14px;
+    --ink: #0f1f2a; --ink-2: #44545e; --ink-3: #5a6972;
+    --line: #e2e3dc; --paper: #f8f6f1; --card: #ffffff;
+    --water: #0b6f78; --water-dark: #08525a; --water-tint: #e4f1f1;
+    --sun: #f0b03a; --danger: #b3261e; --ok: #1f7a4d;
+    --r-sm: 8px; --r-md: 14px; --r-lg: 22px;
+    --shadow: 0 24px 60px -32px rgba(15,31,42,.35);
+    --display: Fraunces, Georgia, serif; --text: Inter, system-ui, -apple-system, sans-serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; font-family: Inter, system-ui, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; }
-  a { color: var(--water-dark); }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-  header.top { position: sticky; top: 0; z-index: 10; background: rgba(247,245,240,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-  .logo { font-family: Fraunces, serif; font-weight: 700; font-size: 22px; letter-spacing: -.3px; color: var(--ink); text-decoration: none; }
-  .logo span { color: var(--water); }
-  .btn { display: inline-block; border: 0; cursor: pointer; font: 600 15px Inter, sans-serif; padding: 12px 20px; border-radius: 999px; background: var(--water); color: #fff; text-decoration: none; transition: background .15s; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+  body { margin: 0; font: 400 17px/1.6 var(--text); color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; }
+  a { color: var(--water-dark); text-underline-offset: 3px; }
+  :focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; border-radius: 4px; }
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+  .num { font-variant-numeric: tabular-nums lining-nums; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 10px 14px; border-radius: var(--r-sm); z-index: 50; }
+  .skip:focus { left: 8px; }
+
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; border: 1.5px solid transparent; cursor: pointer; font: 600 16px var(--text); padding: 12px 22px; border-radius: 999px; background: var(--water); color: #fff; text-decoration: none; transition: background .15s, border-color .15s, color .15s; }
   .btn:hover { background: var(--water-dark); }
-  .btn.ghost { background: transparent; color: var(--water-dark); border: 1.5px solid var(--water); }
-  .btn:disabled { opacity: .55; cursor: not-allowed; }
+  .btn.secondary { background: var(--card); color: var(--water-dark); border-color: var(--water); }
+  .btn.secondary:hover { background: var(--water-tint); }
+  .btn.sun { background: var(--sun); color: var(--ink); }
+  .btn.sun:hover { background: #e19d22; }
+  .btn:disabled { opacity: .5; cursor: not-allowed; }
+  .quiet { font-weight: 600; color: var(--water-dark); text-decoration: none; }
+  .quiet:hover { text-decoration: underline; }
 
-  .hero { padding: 64px 0 40px; }
-  .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 48px; align-items: center; }
-  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--water-dark); background: var(--water-tint); padding: 6px 12px; border-radius: 999px; }
-  h1 { font-family: Fraunces, serif; font-weight: 700; font-size: clamp(36px, 5vw, 58px); line-height: 1.05; letter-spacing: -1px; margin: 18px 0 16px; }
-  h1 em { font-style: normal; color: var(--water); }
-  .lede { font-size: 19px; color: var(--ink-soft); max-width: 560px; }
-  .hero-cta { margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap; }
-  .price-stack { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px; box-shadow: 0 20px 50px -30px rgba(15,31,42,.35); }
-  .price-stack h3 { margin: 0 0 14px; font-size: 14px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); }
-  .price-row { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px dashed var(--line); font-weight: 500; }
-  .price-row:last-of-type { border-bottom: 0; }
-  .price-row b { font-family: Fraunces, serif; font-size: 20px; }
-  .fine { font-size: 13px; color: var(--ink-soft); }
+  /* Nav */
+  header.top { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo { display: inline-block; white-space: nowrap; font: 700 21px var(--display); letter-spacing: -.3px; color: var(--ink); text-decoration: none; }
+  .logo span { color: var(--water); }
+  .nav-links { display: flex; align-items: center; gap: 28px; }
+  .nav-links a.l { color: var(--ink-2); text-decoration: none; font-weight: 500; font-size: 15px; }
+  .nav-links a.l:hover { color: var(--ink); }
 
-  section { padding: 56px 0; }
-  h2 { font-family: Fraunces, serif; font-size: clamp(28px, 3.4vw, 40px); letter-spacing: -.5px; margin: 0 0 10px; }
-  .sub { color: var(--ink-soft); margin: 0 0 28px; font-size: 17px; }
+  /* Type */
+  .eyebrow { font: 600 13px var(--text); letter-spacing: .08em; text-transform: uppercase; color: var(--water-dark); margin: 0 0 16px; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 700; color: var(--ink); }
+  h1 { font-size: clamp(40px, 5.6vw, 64px); line-height: 1.02; letter-spacing: -1.2px; margin: 0 0 22px; }
+  h1 em { font-style: italic; font-weight: 600; color: var(--water); }
+  h2 { font-size: clamp(30px, 3.6vw, 40px); line-height: 1.08; letter-spacing: -.6px; margin: 0 0 14px; }
+  h3 { font-size: 22px; line-height: 1.2; margin: 0 0 8px; }
+  .lede { font-size: 20px; line-height: 1.5; color: var(--ink-2); max-width: 34ch; margin: 0; }
+  .sub { color: var(--ink-2); margin: 0; max-width: 60ch; }
+  .fine { font-size: 13px; line-height: 1.5; color: var(--ink-3); }
+  section { padding: 96px 0; }
+  .sec-head { margin-bottom: 44px; max-width: 680px; }
+
+  /* Hero */
+  .hero { padding: 72px 0 64px; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
+  .hero-cta { margin-top: 32px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .sheet { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 30px 30px 24px; box-shadow: var(--shadow); }
+  .sheet-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 12px; margin-bottom: 6px; }
+  .sheet-head b { font: 700 20px var(--display); }
+  .sheet-head span { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+  .row { display: flex; align-items: baseline; gap: 10px; padding: 13px 0; }
+  .row .n { font-weight: 500; }
+  .row .n small { display: block; font-size: 13px; color: var(--ink-3); font-weight: 400; }
+  .row .dots { flex: 1; border-bottom: 2px dotted #cfd2c8; transform: translateY(-5px); min-width: 20px; }
+  .row .p { font: 700 22px var(--display); }
+  .sheet .fine { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+
+  /* Trust strip */
+  .strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--card); }
+  .strip ul { list-style: none; margin: 0 auto; padding: 18px 24px; max-width: 1160px; display: flex; flex-wrap: wrap; gap: 12px 40px; justify-content: space-between; }
+  .strip li { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: var(--ink-2); }
+  .ico { width: 20px; height: 20px; flex: none; stroke: var(--water); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 
   /* Estimator */
-  .est { display: grid; grid-template-columns: 1fr 340px; gap: 28px; align-items: start; }
-  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
-  .step { margin-bottom: 30px; }
-  .step:last-child { margin-bottom: 0; }
-  .step-title { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; margin-bottom: 14px; }
-  .step-num { width: 28px; height: 28px; border-radius: 50%; background: var(--water); color: #fff; display: grid; place-items: center; font-size: 14px; }
-  .toggle { display: inline-flex; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 4px; }
-  .toggle button { border: 0; background: transparent; font: 600 14px Inter, sans-serif; padding: 9px 16px; border-radius: 999px; cursor: pointer; color: var(--ink-soft); }
-  .toggle button.on { background: var(--card); color: var(--ink); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
-  .tiers { display: grid; grid-template-columns: repeat(auto-fill, minmax(135px, 1fr)); gap: 12px; }
-  .tier { border: 1.5px solid var(--line); border-radius: var(--radius); padding: 16px 14px; cursor: pointer; background: var(--card); text-align: left; font: inherit; color: inherit; transition: border-color .15s, background .15s; }
-  .tier:hover { border-color: var(--water); }
-  .tier.on { border-color: var(--water); background: var(--water-tint); }
-  .tier .name { font-weight: 700; font-size: 15px; }
-  .tier .size { font-size: 13px; color: var(--ink-soft); }
-  .tier .amt { font-family: Fraunces, serif; font-weight: 700; font-size: 21px; margin-top: 8px; }
-  .addons { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
-  .addon { display: flex; align-items: center; gap: 10px; border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 14px; cursor: pointer; background: var(--card); }
-  .addon.on { border-color: var(--water); background: var(--water-tint); }
-  .addon input { accent-color: var(--water); width: 18px; height: 18px; }
-  .addon .l { flex: 1; font-size: 14px; font-weight: 500; }
-  .addon .p { font-size: 13px; color: var(--ink-soft); white-space: nowrap; }
-  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  label.f { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
-  input.t, select.t { width: 100%; font: 15px Inter, sans-serif; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); }
-  input.t:focus, select.t:focus { outline: none; border-color: var(--water); }
-  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
-  .chip { border: 1.5px solid var(--line); background: #fff; border-radius: 999px; padding: 8px 14px; font: 500 14px Inter, sans-serif; cursor: pointer; color: var(--ink); }
-  .chip.on { border-color: var(--water); background: var(--water-tint); }
-  .q { margin-bottom: 16px; }
-  .consent { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: var(--ink-soft); margin-top: 12px; }
-  .consent input { margin-top: 3px; accent-color: var(--water); width: 16px; height: 16px; flex: none; }
-  .err { color: var(--danger); font-size: 14px; margin-top: 10px; min-height: 20px; }
+  #estimate { background: var(--card); border-bottom: 1px solid var(--line); }
+  .est { display: grid; grid-template-columns: 1fr 360px; gap: 40px; align-items: start; }
+  .step { padding: 32px 0; border-top: 1px solid var(--line); }
+  .step:first-child { border-top: 0; padding-top: 0; }
+  .step-title { display: flex; align-items: center; gap: 12px; font: 700 20px var(--display); margin: 0 0 18px; }
+  .step-num { width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid var(--water); color: var(--water-dark); display: grid; place-items: center; font: 600 14px var(--text); flex: none; }
+  .seg { display: inline-flex; background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 4px; flex-wrap: wrap; }
+  .seg button { min-height: 42px; border: 0; background: transparent; font: 600 15px var(--text); padding: 8px 18px; border-radius: 999px; cursor: pointer; color: var(--ink-2); }
+  .seg button[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 4px rgba(0,0,0,.14); }
+  .note { background: var(--water-tint); border-radius: var(--r-sm); padding: 12px 14px; font-size: 15px; color: var(--ink-2); margin: 14px 0 0; }
 
-  .summary { position: sticky; top: 84px; background: var(--ink); color: #fff; border-radius: 20px; padding: 26px; }
-  .summary h3 { margin: 0 0 4px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: #9fb6bf; }
-  .summary .total { font-family: Fraunces, serif; font-size: 44px; font-weight: 700; line-height: 1.1; margin: 6px 0 2px; }
-  .summary .plus { color: #9fb6bf; font-size: 14px; }
-  .summary ul { list-style: none; padding: 0; margin: 18px 0; border-top: 1px solid rgba(255,255,255,.12); }
-  .summary li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.12); font-size: 14px; }
-  .summary .note { font-size: 12px; color: #9fb6bf; }
-  .summary .btn { width: 100%; background: var(--sun); color: var(--ink); margin-top: 6px; }
-  .summary .btn:hover { background: #e5a42a; }
+  .sizes { display: grid; grid-template-columns: 1fr 260px; gap: 20px; align-items: start; }
+  .tiers { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .opt { position: relative; border: 1.5px solid var(--line); border-radius: var(--r-md); padding: 14px 16px; cursor: pointer; background: var(--card); text-align: left; font: inherit; color: inherit; transition: border-color .15s, background .15s; }
+  .opt:hover { border-color: var(--water); }
+  .opt[aria-pressed="true"], .opt.on { border-color: var(--water); background: var(--water-tint); }
+  .opt[aria-pressed="true"]::after { content: ""; position: absolute; top: 12px; right: 12px; width: 18px; height: 18px; border-radius: 50%; background: var(--water) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/12px no-repeat; }
+  .opt .name { font-weight: 600; font-size: 16px; padding-right: 22px; }
+  .opt .size { font-size: 13px; color: var(--ink-3); }
+  .opt .amt { font: 700 20px var(--display); margin-top: 8px; }
+  .opt .amt small { font: 500 12px var(--text); color: var(--ink-3); margin-right: 3px; }
+
+  .plan { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md); padding: 14px; text-align: center; }
+  .plan svg { width: 100%; height: auto; display: block; }
+  .plan p { margin: 8px 0 0; font-size: 13px; color: var(--ink-3); }
+
+  .addons { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+  .addon { display: flex; align-items: center; gap: 12px; min-height: 56px; }
+  .addon input { accent-color: var(--water); width: 20px; height: 20px; flex: none; margin: 0; }
+  .addon .l { flex: 1; font-size: 15px; font-weight: 500; }
+  .addon .p { font-size: 14px; color: var(--ink-2); white-space: nowrap; }
+
+  .q { margin-bottom: 20px; }
+  .q:last-child { margin-bottom: 0; }
+  .lbl { display: block; font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+  .lbl .fine { font-weight: 400; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; }
+  .chip { min-height: 44px; border: 1.5px solid var(--line); background: var(--card); border-radius: 999px; padding: 8px 16px; font: 500 15px var(--text); cursor: pointer; color: var(--ink); }
+  .chip:hover { border-color: var(--water); }
+  .chip[aria-pressed="true"] { border-color: var(--water); background: var(--water-tint); color: var(--water-dark); font-weight: 600; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+  .t { width: 100%; min-height: 48px; font: 16px var(--text); padding: 11px 14px; border: 1.5px solid #d6d8cf; border-radius: var(--r-sm); background: #fff; color: var(--ink); }
+  .t:hover { border-color: #b9bdb1; }
+  .t:focus { outline: none; border-color: var(--water); box-shadow: 0 0 0 3px rgba(240,176,58,.55); }
+  .consent { display: flex; gap: 12px; align-items: flex-start; font-size: 13px; line-height: 1.5; color: var(--ink-2); margin-top: 14px; cursor: pointer; }
+  .consent input { margin-top: 2px; accent-color: var(--water); width: 18px; height: 18px; flex: none; }
+  .err { color: var(--danger); font-size: 15px; font-weight: 500; margin: 14px 0 0; min-height: 22px; }
+  .submit-row { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 8px; }
+
+  .summary { position: sticky; top: 92px; background: var(--ink); color: #fff; border-radius: var(--r-lg); padding: 28px; box-shadow: var(--shadow); }
+  .summary .k { margin: 0; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: #a9bcc3; }
+  .summary .total { font: 700 52px/1.05 var(--display); margin: 8px 0 2px; letter-spacing: -1px; }
+  .summary .plus { color: #a9bcc3; font-size: 14px; }
+  .summary ul { list-style: none; padding: 0; margin: 20px 0; border-top: 1px solid rgba(255,255,255,.14); }
+  .summary li { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,.14); font-size: 15px; }
+  .summary li span:last-child { white-space: nowrap; }
+  .summary .fine { color: #a9bcc3; }
+  .summary .btn { width: 100%; margin-top: 8px; }
 
   .result { display: none; }
   .result.show { display: block; }
-  .result pre { white-space: pre-wrap; font: 15px/1.6 Inter, sans-serif; background: var(--water-tint); padding: 18px; border-radius: 12px; margin: 16px 0; }
+  .result .badge { display: inline-flex; align-items: center; gap: 8px; color: var(--ok); font-weight: 600; margin-bottom: 10px; }
+  .result pre { white-space: pre-wrap; font: 15px/1.65 var(--text); background: var(--paper); border: 1px solid var(--line); padding: 20px; border-radius: var(--r-md); margin: 20px 0; }
 
-  .how { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .how div { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
-  .how b { display: block; font-family: Fraunces, serif; font-size: 30px; color: var(--water); }
-  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .facts div { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
-  .facts h4 { margin: 0 0 6px; }
-  .faq details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin-bottom: 10px; }
-  .faq summary { font-weight: 600; cursor: pointer; }
-  .faq p { margin: 10px 0 0; color: var(--ink-soft); }
+  .mbar { display: none; }
 
-  footer { border-top: 1px solid var(--line); padding: 36px 0 48px; font-size: 13px; color: var(--ink-soft); }
-  footer .links { display: flex; gap: 18px; margin-top: 12px; }
+  /* How it works */
+  .timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; position: relative; }
+  .timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 19px; border-top: 2px dashed #cfd2c8; }
+  .timeline li { position: relative; }
+  .timeline .dot { width: 40px; height: 40px; border-radius: 50%; background: var(--paper); border: 2px solid var(--water); display: grid; place-items: center; font: 700 17px var(--display); color: var(--water-dark); margin-bottom: 18px; position: relative; }
+  .timeline li:last-child .dot { background: var(--water); color: #fff; }
+  .timeline h3 { font-size: 20px; }
+  .timeline p { margin: 0; color: var(--ink-2); font-size: 16px; }
 
-  @media (max-width: 900px) {
-    .hero .wrap, .est { grid-template-columns: 1fr; }
+  /* Spec sheet */
+  #spec { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .spec { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; }
+  .spec dl { margin: 0; border-top: 2px solid var(--ink); }
+  .spec .item { display: grid; grid-template-columns: 180px 1fr; gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .spec dt { font-weight: 600; }
+  .spec dd { margin: 0; color: var(--ink-2); }
+
+  /* Situations */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .case { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+  .case p { margin: 0; color: var(--ink-2); }
+  .case .quiet { margin-top: auto; padding-top: 8px; }
+  .case svg.mini { width: 120px; height: 72px; }
+
+  /* FAQ */
+  .faq .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq details:first-of-type { border-top: 2px solid var(--ink); }
+  .faq summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-weight: 600; font-size: 18px; cursor: pointer; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font: 400 26px var(--text); color: var(--water); line-height: 1; transition: transform .2s; }
+  .faq details[open] summary::after { transform: rotate(45deg); }
+  .faq details p { margin: 0 0 22px; color: var(--ink-2); max-width: 62ch; }
+
+  /* Closing CTA */
+  .close { padding: 0 0 96px; }
+  .close .box { background: var(--ink); color: #fff; border-radius: var(--r-lg); padding: 56px; display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; }
+  .close h2 { color: #fff; margin: 0 0 8px; }
+  .close p { margin: 0; color: #c4d2d7; }
+
+  footer { border-top: 1px solid var(--line); padding: 48px 0 56px; font-size: 14px; color: var(--ink-2); }
+  footer .cols { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; }
+  footer .links { display: flex; gap: 20px; margin-top: 14px; flex-wrap: wrap; }
+  footer p { margin: 0; }
+
+  @media (max-width: 980px) {
+    .hero .wrap, .est, .spec, .faq .wrap, footer .cols { grid-template-columns: 1fr; gap: 40px; }
     .summary { position: static; }
-    .how { grid-template-columns: 1fr 1fr; }
-    .facts { grid-template-columns: 1fr; }
+    .timeline { grid-template-columns: 1fr 1fr; gap: 40px 32px; }
+    .timeline::before { display: none; }
+    .lede { max-width: none; }
   }
-  @media (max-width: 560px) {
-    .grid2 { grid-template-columns: 1fr; }
-    .how { grid-template-columns: 1fr; }
-    .panel { padding: 20px; }
+  @media (max-width: 720px) {
+    body { font-size: 16px; }
+    section { padding: 64px 0; }
+    .wrap { padding: 0 20px; }
+    .hero { padding: 40px 0 48px; }
+    .nav-links a.l { display: none; }
+    .sizes { grid-template-columns: 1fr; }
+    .plan { order: -1; max-width: 340px; }
+    .grid2, .two { grid-template-columns: 1fr; }
+    .timeline { grid-template-columns: 1fr; }
+    .spec .item { grid-template-columns: 1fr; gap: 4px; }
+    .sheet { padding: 22px 20px 18px; }
+    .close .box { padding: 36px 24px; }
+    .strip ul { justify-content: flex-start; padding: 16px 20px; }
+    .mbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--ink); color: #fff; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); align-items: center; justify-content: space-between; gap: 12px; transform: translateY(110%); transition: transform .2s; }
+    .mbar.show { transform: none; }
+    .mbar .v { font: 700 24px var(--display); }
+    .mbar .k { font-size: 12px; color: #a9bcc3; }
+    .mbar .btn { min-height: 44px; padding: 8px 18px; font-size: 15px; }
+    body.has-bar { padding-bottom: 76px; }
   }
 </style>
 </head>
 <body>
+<a class="skip" href="#estimate">Skip to the estimator</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#">Clear<span>Quote</span> Home</a>
-    <a class="btn" href="#estimate">Get my price</a>
+    <a class="logo" href="#top" aria-label="ClearQuote Home, back to top">Clear<span>Quote</span>&nbsp;Home</a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="l" href="#how">How it works</a>
+      <a class="l" href="#spec">What's included</a>
+      <a class="l" href="#faq">FAQ</a>
+      <a class="btn" href="#estimate">Get my price</a>
+    </nav>
   </div>
 </header>
 
+<main id="top">
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow">Southern California pools</span>
-      <h1>See what a modern concrete pool <em>actually costs</em>, before anyone calls you.</h1>
-      <p class="lede">Pick a size and the upgrades you want. You'll see the builder's real starting price in under a minute. When you're ready, we'll set up a free backyard consultation with a licensed builder.</p>
+      <p class="eyebrow">Modern concrete pools · Southern California</p>
+      <h1>See what a pool <em>actually costs</em>, before anyone calls you.</h1>
+      <p class="lede">Pick a size and the upgrades you want. You'll see the builder's published starting price in about a minute. When you're ready, we'll book a free backyard review with a licensed builder.</p>
       <div class="hero-cta">
-        <a class="btn" href="#estimate">Build my estimate</a>
-        <a class="btn ghost" href="#how">How it works</a>
+        <a class="btn" href="#estimate">Build my estimate <svg class="ico" style="stroke:#fff" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="quiet" href="#how">How it works</a>
       </div>
     </div>
-    <div class="price-stack" aria-live="polite">
-      <h3>Published starting prices</h3>
-      <div id="heroPrices"><div class="fine">Loading current prices…</div></div>
-      <p class="fine" style="margin-top:14px">Plus permits. Final price confirmed by the builder after a free site review.</p>
+    <div class="sheet" aria-live="polite">
+      <div class="sheet-head"><b>Starting prices</b><span>Published by the builder</span></div>
+      <div id="heroPrices"><p class="fine">Loading current prices…</p></div>
+      <p class="fine">Plus permits. Your final price is confirmed by the builder after a free site review.</p>
     </div>
   </div>
 </section>
 
-<section id="estimate">
+<div class="strip">
+  <ul>
+    <li><svg class="ico" aria-hidden="true"><use href="#i-tag"/></svg>Builder's published pricing</li>
+    <li><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>Licensed CA contractor · Lic #1149959</li>
+    <li><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg>Free 15-minute site review</li>
+    <li><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Serving Southern California</li>
+  </ul>
+</div>
+
+<section id="estimate" aria-labelledby="estH">
   <div class="wrap">
-    <h2>Build your pool estimate</h2>
-    <p class="sub">Prices update as you go. No account, no sales pitch.</p>
+    <div class="sec-head">
+      <p class="eyebrow">Estimator</p>
+      <h2 id="estH">Build your pool estimate</h2>
+      <p class="sub">Prices update as you go. No account, no sales pitch.</p>
+    </div>
 
     <div class="est">
-      <div class="panel" id="estPanel">
+      <div id="estPanel">
         <div class="step">
-          <div class="step-title"><span class="step-num">1</span> What are you planning?</div>
-          <div class="toggle" id="typeToggle">
-            <button type="button" class="on" data-type="NEW_BUILD">A new pool</button>
-            <button type="button" data-type="CONVERSION">Replace my old pool</button>
+          <h3 class="step-title"><span class="step-num" aria-hidden="true">1</span> What are you planning?</h3>
+          <div class="seg" id="typeToggle" role="group" aria-label="Project type">
+            <button type="button" aria-pressed="true" data-type="NEW_BUILD">A new pool</button>
+            <button type="button" aria-pressed="false" data-type="CONVERSION">Replace my old pool</button>
           </div>
-          <p class="fine" id="convNote" style="display:none;margin-top:10px">Got a dated pool? The builder can turn it into a modern one. Removing the old pool is priced at your free site review.</p>
+          <p class="note" id="convNote" hidden>Got a dated pool? The builder can turn it into a modern one. Removing the old pool is priced at your free site review.</p>
         </div>
 
         <div class="step">
-          <div class="step-title"><span class="step-num">2</span> Pick a size</div>
-          <div class="tiers" id="tiers"><div class="fine">Loading sizes…</div></div>
+          <h3 class="step-title"><span class="step-num" aria-hidden="true">2</span> Pick a size</h3>
+          <div class="sizes">
+            <div class="tiers" id="tiers" role="group" aria-label="Pool size"><p class="fine">Loading sizes…</p></div>
+            <figure class="plan" style="margin:0" aria-hidden="true">
+              <svg id="planSvg" viewBox="0 0 240 170"></svg>
+              <p id="planCap">Pick a size to see it to scale</p>
+            </figure>
+          </div>
         </div>
 
         <div class="step">
-          <div class="step-title"><span class="step-num">3</span> Add upgrades</div>
+          <h3 class="step-title"><span class="step-num" aria-hidden="true">3</span> Add upgrades</h3>
           <div class="addons" id="addons"></div>
         </div>
 
         <div class="step">
-          <div class="step-title"><span class="step-num">4</span> Quick fit check</div>
+          <h3 class="step-title"><span class="step-num" aria-hidden="true">4</span> Quick fit check</h3>
           <div class="q">
-            <label class="f">Do you own the home?</label>
-            <div class="chips" data-field="owner">
-              <button type="button" class="chip" data-v="yes">Yes</button>
-              <button type="button" class="chip" data-v="closing">Closing within 30 days</button>
-              <button type="button" class="chip" data-v="no">No, I rent</button>
+            <span class="lbl" id="q-owner">Do you own the home?</span>
+            <div class="chips" data-field="owner" role="group" aria-labelledby="q-owner">
+              <button type="button" class="chip" aria-pressed="false" data-v="yes">Yes</button>
+              <button type="button" class="chip" aria-pressed="false" data-v="closing">Closing within 30 days</button>
+              <button type="button" class="chip" aria-pressed="false" data-v="no">No, I rent</button>
             </div>
           </div>
           <div class="q">
-            <label class="f">Is the backyard mostly flat?</label>
-            <div class="chips" data-field="site_flat">
-              <button type="button" class="chip" data-v="yes">Yes</button>
-              <button type="button" class="chip" data-v="no">It's sloped</button>
-              <button type="button" class="chip" data-v="unsure">Not sure</button>
+            <span class="lbl" id="q-flat">Is the backyard mostly flat?</span>
+            <div class="chips" data-field="site_flat" role="group" aria-labelledby="q-flat">
+              <button type="button" class="chip" aria-pressed="false" data-v="yes">Yes</button>
+              <button type="button" class="chip" aria-pressed="false" data-v="no">It's sloped</button>
+              <button type="button" class="chip" aria-pressed="false" data-v="unsure">Not sure</button>
             </div>
           </div>
           <div class="q">
-            <label class="f">Is there at least 4 ft of side-yard access for equipment?</label>
-            <div class="chips" data-field="access_4ft">
-              <button type="button" class="chip" data-v="yes">Yes</button>
-              <button type="button" class="chip" data-v="no">No</button>
-              <button type="button" class="chip" data-v="unsure">Not sure</button>
+            <span class="lbl" id="q-access">Is there at least 4 ft of side-yard access for equipment?</span>
+            <div class="chips" data-field="access_4ft" role="group" aria-labelledby="q-access">
+              <button type="button" class="chip" aria-pressed="false" data-v="yes">Yes</button>
+              <button type="button" class="chip" aria-pressed="false" data-v="no">No</button>
+              <button type="button" class="chip" aria-pressed="false" data-v="unsure">Not sure</button>
             </div>
           </div>
           <div class="grid2">
             <div class="q">
-              <label class="f" for="timeline">When do you want to start?</label>
+              <label class="lbl" for="timeline">When do you want to start?</label>
               <select class="t" id="timeline">
                 <option value="">Choose one</option>
                 <option value="0-3">In the next 3 months</option>
@@ -221,7 +352,7 @@
               </select>
             </div>
             <div class="q">
-              <label class="f" for="pay">How would you pay?</label>
+              <label class="lbl" for="pay">How would you pay?</label>
               <select class="t" id="pay">
                 <option value="">Choose one</option>
                 <option value="cash">Cash</option>
@@ -233,89 +364,150 @@
         </div>
 
         <div class="step">
-          <div class="step-title"><span class="step-num">5</span> Where should we send your estimate?</div>
+          <h3 class="step-title"><span class="step-num" aria-hidden="true">5</span> Where should we send your estimate?</h3>
           <div class="grid2">
-            <div class="q"><label class="f" for="name">Full name</label><input class="t" id="name" autocomplete="name"></div>
-            <div class="q"><label class="f" for="phone">Mobile phone</label><input class="t" id="phone" type="tel" autocomplete="tel" placeholder="(714) 555-0123"></div>
-            <div class="q"><label class="f" for="email">Email</label><input class="t" id="email" type="email" autocomplete="email"></div>
-            <div class="q"><label class="f" for="zip">Property ZIP code</label><input class="t" id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code"></div>
+            <div class="q"><label class="lbl" for="name">Full name</label><input class="t" id="name" autocomplete="name"></div>
+            <div class="q"><label class="lbl" for="phone">Mobile phone</label><input class="t" id="phone" type="tel" autocomplete="tel" placeholder="(714) 555-0123"></div>
+            <div class="q"><label class="lbl" for="email">Email</label><input class="t" id="email" type="email" autocomplete="email"></div>
+            <div class="q"><label class="lbl" for="zip">Property ZIP code</label><input class="t" id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code"></div>
           </div>
-          <div class="q"><label class="f" for="addr">Street address <span class="fine">(optional, helps the builder prep)</span></label><input class="t" id="addr" autocomplete="street-address"></div>
-          <div class="q" id="existingWrap" style="display:none"><label class="f" for="existing">Tell us about your current pool</label><input class="t" id="existing" placeholder="Rough size, shape, age, condition"></div>
+          <div class="q" style="margin-top:16px"><label class="lbl" for="addr">Street address <span class="fine">(optional, helps the builder prep)</span></label><input class="t" id="addr" autocomplete="street-address"></div>
+          <div class="q" id="existingWrap" hidden><label class="lbl" for="existing">Tell us about your current pool</label><input class="t" id="existing" placeholder="Rough size, shape, age, condition"></div>
 
           <label class="consent"><input type="checkbox" id="consentSms"> <span>Text me my estimate and updates. By checking this box, I agree that ClearQuote Home may send automated text messages about my pool estimate to the number above. Consent isn't required to buy anything. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help.</span></label>
           <label class="consent"><input type="checkbox" id="consentVoice"> <span>You may call me, including with an AI-generated voice, to answer questions and schedule my consultation. Consent isn't required to buy anything.</span></label>
-          <p class="fine" style="margin-top:12px">By submitting, you agree to our <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>, and that we may share your details with the licensed builder you're matched with so they can prepare your consultation.</p>
+          <p class="fine" style="margin-top:14px">By submitting, you agree to our <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>, and that we may share your details with the licensed builder you're matched with so they can prepare your consultation.</p>
 
-          <div class="err" id="err" role="alert"></div>
-          <button class="btn" id="submitBtn" type="button" style="margin-top:6px">Get my estimate</button>
+          <p class="err" id="err" role="alert"></p>
+          <div class="submit-row">
+            <button class="btn" id="submitBtn" type="button">Get my estimate</button>
+            <span class="fine">Takes a few seconds. We email you a copy.</span>
+          </div>
         </div>
       </div>
 
-      <div class="panel result" id="resultPanel">
+      <div class="result" id="resultPanel" tabindex="-1">
+        <div class="badge"><svg class="ico" style="stroke:var(--ok)" aria-hidden="true"><use href="#i-check"/></svg><span>Sent</span></div>
         <h2 id="resultTitle">Your estimate is ready</h2>
         <p class="sub" id="resultSub"></p>
         <pre id="resultText"></pre>
         <p id="resultNext"></p>
-        <button class="btn ghost" type="button" onclick="location.reload()">Start a new estimate</button>
+        <button class="btn secondary" type="button" onclick="location.reload()">Start a new estimate</button>
       </div>
 
-      <aside class="summary" aria-live="polite">
-        <h3>Estimated starting total</h3>
-        <div class="total" id="total">$0</div>
+      <aside class="summary" id="summary" aria-label="Estimate summary">
+        <p class="k">Estimated starting total</p>
+        <div class="total num" id="total" aria-live="polite">$0</div>
         <div class="plus">+ permits</div>
         <ul id="lines"><li><span>Pick a size to start</span><span></span></li></ul>
-        <p class="note">Builder's published starting prices. Not included: city permits, a soils report if required, landscaping. Sloped yards or tight access can add cost. Your final out-the-door price is confirmed after a free site review.</p>
-        <a class="btn" href="#name" onclick="document.getElementById('name').focus()">Send me this estimate</a>
+        <p class="fine">Builder's published starting prices. Not included: city permits, a soils report if required, landscaping. Sloped yards or tight access can add cost. Your final out-the-door price is confirmed after a free site review.</p>
+        <a class="btn sun" href="#name" id="sumCta">Send me this estimate</a>
       </aside>
     </div>
   </div>
 </section>
 
-<section id="how">
+<section id="how" aria-labelledby="howH">
   <div class="wrap">
-    <h2>How it works</h2>
-    <p class="sub">We do the price-shopping legwork. A licensed builder does the building.</p>
-    <div class="how">
-      <div><b>1</b><strong>See the real price</strong><p class="fine">Starting prices straight from the builder's published price list. No "call for a quote."</p></div>
-      <div><b>2</b><strong>Quick fit check</strong><p class="fine">A few questions so you don't waste time on a consultation that can't work for your yard.</p></div>
-      <div><b>3</b><strong>Free site review</strong><p class="fine">We book a free 15-minute backyard consultation with a licensed builder who confirms your final price.</p></div>
-      <div><b>4</b><strong>Swim in weeks</strong><p class="fine">Most builds finish in about six weeks from the first dig, after city permits.</p></div>
+    <div class="sec-head">
+      <p class="eyebrow">How it works</p>
+      <h2 id="howH">We do the price-shopping. A licensed builder does the building.</h2>
+    </div>
+    <ol class="timeline">
+      <li><div class="dot" aria-hidden="true">1</div><h3>See the real price</h3><p>Starting prices straight from the builder's published price list. No "call for a quote."</p></li>
+      <li><div class="dot" aria-hidden="true">2</div><h3>Quick fit check</h3><p>A few questions so you don't book a consultation that can't work for your yard.</p></li>
+      <li><div class="dot" aria-hidden="true">3</div><h3>Free site review</h3><p>We book a free 15-minute backyard consultation where the builder confirms your final price.</p></li>
+      <li><div class="dot" aria-hidden="true">4</div><h3>Swim in weeks</h3><p>Most builds finish in about six weeks from the first dig, after city permits.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="spec" aria-labelledby="specH">
+  <div class="wrap spec">
+    <div>
+      <p class="eyebrow">What's included</p>
+      <h2 id="specH">What you get for the price</h2>
+      <p class="sub">The builder we work with in SoCal focuses on modern rectangular concrete pools with premium finishes.</p>
+    </div>
+    <dl>
+      <div class="item"><dt>Shell</dt><dd>Steel-reinforced 4,500 psi shotcrete with a lifetime structural warranty.</dd></div>
+      <div class="item"><dt>Coping and tile</dt><dd>Waterfall-edge porcelain coping with matching tile.</dd></div>
+      <div class="item"><dt>Interior</dt><dd>Mini pebble finish rated for 20+ years.</dd></div>
+      <div class="item"><dt>Permits</dt><dd>Handled by the builder's in-house permit team. City fees are billed separately.</dd></div>
+      <div class="item"><dt>Build time</dt><dd>About six weeks of construction, versus 10 to 16+ weeks for many traditional builds.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section aria-labelledby="casesH">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Common situations</p>
+      <h2 id="casesH">Small yard? Old pool? Both are common.</h2>
+    </div>
+    <div class="two">
+      <div class="case">
+        <svg class="mini" viewBox="0 0 120 72" aria-hidden="true"><rect x="2" y="2" width="116" height="68" rx="4" fill="none" stroke="#cfd2c8" stroke-width="2" stroke-dasharray="4 4"/><rect x="38" y="20" width="44" height="32" rx="2" fill="#e4f1f1" stroke="#0b6f78" stroke-width="2"/></svg>
+        <h3>Compact backyards</h3>
+        <p>The 8' x 15' plunge pool fits many small SoCal yards. The main need is about 4 ft of side access for equipment; setbacks are checked at the free site review.</p>
+        <a class="quiet" href="#estimate">Price a plunge pool →</a>
+      </div>
+      <div class="case">
+        <svg class="mini" viewBox="0 0 120 72" aria-hidden="true"><path d="M20 36c0-16 18-24 34-20s22-6 36 2 14 30-6 34-30-4-44 0-20-2-20-16z" fill="none" stroke="#cfd2c8" stroke-width="2" stroke-dasharray="4 4"/><rect x="26" y="18" width="68" height="36" rx="2" fill="#e4f1f1" stroke="#0b6f78" stroke-width="2"/></svg>
+        <h3>Replacing a dated pool</h3>
+        <p>The builder can convert an older pool into a modern rectangular one. Choose "Replace my old pool" in the estimator; removal is priced at your site review.</p>
+        <a class="quiet" href="#estimate" data-pick="CONVERSION">Start a conversion estimate →</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section>
+<section class="faq" id="faq" aria-labelledby="faqH">
   <div class="wrap">
-    <h2>What you get for the price</h2>
-    <p class="sub">The builder we work with in SoCal focuses on modern rectangular concrete pools with premium finishes.</p>
-    <div class="facts">
-      <div><h4>Built to last</h4><p class="fine">Steel-reinforced 4,500 psi shotcrete shell with a lifetime structural warranty.</p></div>
-      <div><h4>Modern finish</h4><p class="fine">Waterfall-edge porcelain coping with matching tile, and a mini pebble interior rated for 20+ years.</p></div>
-      <div><h4>Faster build</h4><p class="fine">In-house permit team and about six weeks of construction, versus 10 to 16+ weeks for many traditional builds.</p></div>
+    <div>
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faqH">Questions</h2>
+      <p class="sub">Something else? Email <a href="mailto:pools@theclearquote.com">pools@theclearquote.com</a>.</p>
+    </div>
+    <div>
+      <details><summary>Are these real prices?</summary><p>Yes. They're the builder's published starting prices for each size and upgrade. Your final out-the-door price depends on permits, soil, access, and your exact design, and is confirmed after a free site review.</p></details>
+      <details><summary>Who builds the pool?</summary><p>ClearQuote Home is a referral service, not a contractor. Pools are designed and built by Modul Pools, a licensed California contractor (CA Lic #1149959).</p></details>
+      <details><summary>What does the site review cost?</summary><p>Nothing. It's a free 15-minute backyard consultation with the builder, who checks access, slope and setbacks and confirms your price.</p></details>
+      <details><summary>Will a pool fit in my small yard?</summary><p>Often, yes. The 8' x 15' plunge pool fits many compact yards. Equipment needs about 4 ft of side access, and setbacks are checked at the free site review.</p></details>
+      <details><summary>I already have a pool. Can you help?</summary><p>Yes. Choose "Replace my old pool" in the estimator. The builder reviews your existing pool and prices the conversion at your free site review.</p></details>
+      <details><summary>Where do you work?</summary><p>Southern California, including Los Angeles, Orange, Riverside, San Bernardino, San Diego, and Ventura counties.</p></details>
     </div>
   </div>
 </section>
 
-<section class="faq">
+<section class="close">
   <div class="wrap">
-    <h2>Questions</h2>
-    <details><summary>Are these real prices?</summary><p>Yes. They're the builder's published starting prices for each size and upgrade. Your final out-the-door price depends on permits, soil, access, and your exact design, and is confirmed after a free site review.</p></details>
-    <details><summary>Who builds the pool?</summary><p>ClearQuote Home is a referral service, not a contractor. Pools are designed and built by Modul Pools, a licensed California contractor (CA Lic #1149959).</p></details>
-    <details><summary>Can I finance it?</summary><p>Financing is available through the builder's lending partners. Their team walks you through options at your consultation.</p></details>
-    <details><summary>Will a pool fit in my small yard?</summary><p>Often, yes. The 8' x 15' plunge pool fits many compact yards. Equipment needs about 4 ft of side access, and setbacks are checked at the free site review.</p></details>
-    <details><summary>I already have a pool. Can you help?</summary><p>Yes. Choose "Replace my old pool" above. The builder reviews your existing pool and prices the conversion at your free site review.</p></details>
-    <details><summary>Where do you work?</summary><p>Southern California, including Los Angeles, Orange, Riverside, San Bernardino, San Diego, and Ventura counties.</p></details>
+    <div class="box">
+      <div>
+        <h2>Know your number in a minute.</h2>
+        <p>Published pricing. A free site review when you're ready.</p>
+      </div>
+      <a class="btn sun" href="#estimate">Build my estimate</a>
+    </div>
   </div>
 </section>
+</main>
 
 <footer>
-  <div class="wrap">
-    <div><strong>ClearQuote Home</strong> · pools@theclearquote.com</div>
-    <p>ClearQuote Home is a homeowner referral service. We are not a licensed contractor and do not perform construction. Pools are designed, sold, and built by Modul Pools (CA Lic #1149959), an independent licensed contractor. Prices shown are the builder's published starting prices and may change; your final price is set in your contract with the builder. Financing, when available, is offered by the builder's independent lending partners.</p>
-    <div class="links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; SMS Terms</a></div>
+  <div class="wrap cols">
+    <div>
+      <a class="logo" href="#top">Clear<span>Quote</span>&nbsp;Home</a>
+      <p style="margin-top:10px"><a href="mailto:pools@theclearquote.com">pools@theclearquote.com</a></p>
+      <div class="links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; SMS Terms</a></div>
+    </div>
+    <p class="fine">ClearQuote Home is a homeowner referral service. We are not a licensed contractor and do not perform construction. Pools are designed, sold, and built by Modul Pools (CA Lic #1149959), an independent licensed contractor. Prices shown are the builder's published starting prices and may change; your final price is set in your contract with the builder.</p>
   </div>
 </footer>
+
+<div class="mbar" id="mbar" aria-hidden="true">
+  <div><div class="k">Starting total</div><div class="v num" id="mTotal">$0</div></div>
+  <a class="btn sun" href="#name" tabindex="-1">Send it to me</a>
+</div>
 
 <script>
 (function () {
@@ -325,43 +517,69 @@
 
   function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
   function $(id) { return document.getElementById(id); }
+  function all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function sizeOf(label) { var m = label.match(/^(\d+'\s*x\s*\d+')\s+(.*)$/); return m ? { size: m[1], name: m[2] } : { size: '', name: label }; }
+  function dims(size) { var m = String(size).match(/(\d+)'\s*x\s*(\d+)'/); return m ? { w: +m[1], l: +m[2] } : null; }
+  function setPressed(group, el) { all('[aria-pressed]', group).forEach(function (x) { x.setAttribute('aria-pressed', x === el ? 'true' : 'false'); }); }
+
+  /* Scale drawing of the selected pool */
+  function drawPlan() {
+    var t = state.tiers.filter(function (x) { return x.code === state.tier; })[0];
+    var d = t && t.price ? dims(sizeOf(t.label).size) : null;
+    var svg = '<rect x="4" y="4" width="232" height="162" rx="6" fill="#fff" stroke="#e2e3dc" stroke-width="1.5"/>';
+    var maxL = 30, maxW = 15, s = Math.min(200 / maxL, 120 / maxW);
+    if (!d) {
+      svg += '<rect x="60" y="55" width="120" height="60" rx="2" fill="none" stroke="#cfd2c8" stroke-width="2" stroke-dasharray="5 5"/>';
+      $('planCap').textContent = t ? 'Custom size: designed at your site review' : 'Pick a size to see it to scale';
+    } else {
+      var L = d.l * s, W = d.w * s, x = (240 - L) / 2, y = (170 - W) / 2;
+      svg += '<rect x="' + (x - 5) + '" y="' + (y - 5) + '" width="' + (L + 10) + '" height="' + (W + 10) + '" rx="3" fill="#ecebe4"/>';
+      svg += '<rect x="' + x + '" y="' + y + '" width="' + L + '" height="' + W + '" fill="#e4f1f1" stroke="#0b6f78" stroke-width="2"/>';
+      for (var i = 1; i <= 2; i++) svg += '<line x1="' + (x + i * 7) + '" y1="' + y + '" x2="' + (x + i * 7) + '" y2="' + (y + W) + '" stroke="#0b6f78" stroke-width="1" opacity=".5"/>';
+      if (state.addons.ADDON_SPA) { var sp = Math.min(W * .8, 7 * s); svg += '<rect x="' + (x + L - sp - 4) + '" y="' + (y + 4) + '" width="' + sp + '" height="' + sp + '" fill="#cfe7e8" stroke="#0b6f78" stroke-width="1.5"/>'; }
+      if (state.addons.ADDON_BAJA) svg += '<rect x="' + (x + 2) + '" y="' + (y + 2) + '" width="' + Math.min(L * .22, 32) + '" height="' + (W - 4) + '" fill="#d6ecec"/>';
+      svg += '<text x="120" y="' + (y + W + 22) + '" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" fill="#44545e">' + d.l + ' ft</text>';
+      svg += '<text x="' + (x - 12) + '" y="' + (y + W / 2 + 4) + '" text-anchor="end" font-family="Inter,sans-serif" font-size="11" fill="#44545e">' + d.w + ' ft</text>';
+      $('planCap').textContent = sizeOf(t.label).name + ', ' + d.w + "' x " + d.l + "', drawn to scale";
+    }
+    $('planSvg').innerHTML = svg;
+  }
 
   function renderPrices() {
     var hero = '';
     state.tiers.forEach(function (t) {
       if (!t.price) return;
       var s = sizeOf(t.label);
-      hero += '<div class="price-row"><span>' + esc(s.size) + ' ' + esc(s.name) + '</span><b>' + money(t.price) + '</b></div>';
+      hero += '<div class="row"><span class="n">' + esc(s.name) + '<small>' + esc(s.size) + '</small></span><span class="dots" aria-hidden="true"></span><span class="p num">' + money(t.price) + '</span></div>';
     });
     $('heroPrices').innerHTML = hero;
 
     var tiers = '';
     state.tiers.forEach(function (t) {
       var s = sizeOf(t.label);
-      tiers += '<button type="button" class="tier" data-code="' + esc(t.code) + '">' +
+      tiers += '<button type="button" class="opt tier" aria-pressed="false" data-code="' + esc(t.code) + '">' +
         '<div class="name">' + esc(t.price ? s.name : 'Custom size') + '</div>' +
-        '<div class="size">' + esc(t.price ? s.size + (t.notes ? ' · ' + t.notes : '') : 'Builder quotes it') + '</div>' +
-        '<div class="amt">' + (t.price ? 'from ' + money(t.price) : 'Custom') + '</div></button>';
+        '<div class="size">' + esc(t.price ? s.size + (t.notes ? ' · ' + t.notes : '') : 'Builder designs it') + '</div>' +
+        '<div class="amt num">' + (t.price ? '<small>from</small>' + money(t.price) : 'Quoted') + '</div></button>';
     });
     $('tiers').innerHTML = tiers;
 
     var adds = '';
     state.addonList.forEach(function (a) {
-      adds += '<label class="addon" data-code="' + esc(a.code) + '"><input type="checkbox" value="' + esc(a.code) + '">' +
-        '<span class="l">' + esc(a.label) + '</span><span class="p">+' + (a.starting ? 'from ' : '') + money(a.price) + '</span></label>';
+      adds += '<label class="opt addon" data-code="' + esc(a.code) + '"><input type="checkbox" value="' + esc(a.code) + '">' +
+        '<span class="l">' + esc(a.label) + '</span><span class="p num">+' + (a.starting ? 'from ' : '') + money(a.price) + '</span></label>';
     });
     $('addons').innerHTML = adds;
 
-    Array.prototype.forEach.call(document.querySelectorAll('.tier'), function (el) {
+    all('.tier').forEach(function (el) {
       el.addEventListener('click', function () {
         state.tier = el.getAttribute('data-code');
-        Array.prototype.forEach.call(document.querySelectorAll('.tier'), function (x) { x.classList.toggle('on', x === el); });
+        setPressed($('tiers'), el);
         update();
       });
     });
-    Array.prototype.forEach.call(document.querySelectorAll('.addon input'), function (el) {
+    all('.addon input').forEach(function (el) {
       el.addEventListener('change', function () {
         state.addons[el.value] = el.checked;
         el.parentNode.classList.toggle('on', el.checked);
@@ -374,66 +592,82 @@
     var total = 0, lines = '';
     var t = state.tiers.filter(function (x) { return x.code === state.tier; })[0];
     if (t) {
-      if (t.price) { total += t.price; lines += '<li><span>' + esc(t.label) + '</span><span>' + money(t.price) + '</span></li>'; }
+      if (t.price) { total += t.price; lines += '<li><span>' + esc(t.label) + '</span><span class="num">' + money(t.price) + '</span></li>'; }
       else { lines += '<li><span>Custom size</span><span>Quoted</span></li>'; }
     }
     state.addonList.forEach(function (a) {
-      if (state.addons[a.code]) { total += a.price; lines += '<li><span>' + esc(a.label) + '</span><span>' + (a.starting ? 'from ' : '') + money(a.price) + '</span></li>'; }
+      if (state.addons[a.code]) { total += a.price; lines += '<li><span>' + esc(a.label) + '</span><span class="num">' + (a.starting ? 'from ' : '') + money(a.price) + '</span></li>'; }
     });
     if (state.type === 'CONVERSION') lines += '<li><span>Old pool removal</span><span>At site review</span></li>';
     $('lines').innerHTML = lines || '<li><span>Pick a size to start</span><span></span></li>';
-    $('total').textContent = (t && !t.price) ? 'Custom' : money(total);
+    var txt = (t && !t.price) ? 'Custom' : money(total);
+    $('total').textContent = txt;
+    $('mTotal').textContent = txt;
+    drawPlan();
+    showBar();
   }
 
-  // Lead type toggle
-  Array.prototype.forEach.call(document.querySelectorAll('#typeToggle button'), function (b) {
-    b.addEventListener('click', function () {
-      state.type = b.getAttribute('data-type');
-      Array.prototype.forEach.call(document.querySelectorAll('#typeToggle button'), function (x) { x.classList.toggle('on', x === b); });
-      var conv = state.type === 'CONVERSION';
-      $('convNote').style.display = conv ? 'block' : 'none';
-      $('existingWrap').style.display = conv ? 'block' : 'none';
-      update();
-    });
-  });
+  /* Mobile total bar: visible while the estimator form is on screen and a size is picked */
+  var estVisible = false, sumVisible = false;
+  function showBar() {
+    var on = estVisible && !sumVisible && !!state.tier && !$('resultPanel').classList.contains('show');
+    $('mbar').classList.toggle('show', on);
+    document.body.classList.toggle('has-bar', on);
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (e) { estVisible = e[0].isIntersecting; showBar(); }).observe($('estPanel'));
+    new IntersectionObserver(function (e) { sumVisible = e[0].isIntersecting; showBar(); }).observe($('summary'));
+  }
 
-  // Chip questions
-  Array.prototype.forEach.call(document.querySelectorAll('.chips'), function (group) {
+  function setType(type) {
+    state.type = type;
+    var btn = all('#typeToggle button').filter(function (b) { return b.getAttribute('data-type') === type; })[0];
+    setPressed($('typeToggle'), btn);
+    var conv = type === 'CONVERSION';
+    $('convNote').hidden = !conv;
+    $('existingWrap').hidden = !conv;
+    update();
+  }
+  all('#typeToggle button').forEach(function (b) { b.addEventListener('click', function () { setType(b.getAttribute('data-type')); }); });
+  all('[data-pick]').forEach(function (a) { a.addEventListener('click', function () { setType(a.getAttribute('data-pick')); }); });
+
+  all('.chips').forEach(function (group) {
     var field = group.getAttribute('data-field');
-    Array.prototype.forEach.call(group.querySelectorAll('.chip'), function (c) {
-      c.addEventListener('click', function () {
-        state.answers[field] = c.getAttribute('data-v');
-        Array.prototype.forEach.call(group.querySelectorAll('.chip'), function (x) { x.classList.toggle('on', x === c); });
-      });
+    all('.chip', group).forEach(function (c) {
+      c.addEventListener('click', function () { state.answers[field] = c.getAttribute('data-v'); setPressed(group, c); });
     });
   });
 
-  // Load prices
+  $('sumCta').addEventListener('click', function (e) { e.preventDefault(); $('name').scrollIntoView({ block: 'center' }); $('name').focus({ preventScroll: true }); });
+  $('mbar').querySelector('a').addEventListener('click', function (e) { e.preventDefault(); $('name').scrollIntoView({ block: 'center' }); $('name').focus({ preventScroll: true }); });
+
+  drawPlan();
+
   fetch(API + '/pricing?niche_id=' + NICHE)
     .then(function (r) { if (!r.ok) throw new Error('bad'); return r.json(); })
     .then(function (d) { state.tiers = d.tiers || []; state.addonList = d.addons || []; renderPrices(); update(); })
     .catch(function () {
-      $('heroPrices').innerHTML = '<div class="fine">Prices are updating. Submit your details and we\'ll send your estimate.</div>';
-      $('tiers').innerHTML = '<div class="fine">Sizes couldn\'t load right now. Please refresh in a moment.</div>';
+      $('heroPrices').innerHTML = '<p class="fine">Prices are updating. Submit your details and we\'ll send your estimate.</p>';
+      $('tiers').innerHTML = '<p class="fine">Sizes couldn\'t load right now. Please refresh in a moment.</p>';
     });
 
-  // Submit
   $('submitBtn').addEventListener('click', function () {
-    var err = '';
+    var err = '', focus = null;
     var digits = $('phone').value.replace(/\D/g, '');
-    if (!state.tier) err = 'Pick a pool size first.';
-    else if (!state.answers.owner) err = 'Let us know if you own the home.';
-    else if (!$('name').value.trim()) err = 'Please enter your name.';
-    else if (!(digits.length === 10 || (digits.length === 11 && digits.charAt(0) === '1'))) err = 'Please enter a valid US mobile number.';
-    else if (!/^\d{5}$/.test($('zip').value.trim())) err = 'Please enter a 5-digit ZIP code.';
-    else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('email').value.trim())) err = 'Please enter your email so we can send your estimate.';
-    else if (!$('timeline').value) err = 'Choose when you want to start.';
+    if (!state.tier) { err = 'Pick a pool size first.'; focus = document.querySelector('.tier'); }
+    else if (!state.answers.owner) { err = 'Let us know if you own the home.'; focus = document.querySelector('[data-field="owner"] .chip'); }
+    else if (!$('name').value.trim()) { err = 'Please enter your name.'; focus = $('name'); }
+    else if (!(digits.length === 10 || (digits.length === 11 && digits.charAt(0) === '1'))) { err = 'Please enter a valid US mobile number.'; focus = $('phone'); }
+    else if (!/^\d{5}$/.test($('zip').value.trim())) { err = 'Please enter a 5-digit ZIP code.'; focus = $('zip'); }
+    else if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('email').value.trim())) { err = 'Please enter your email so we can send your estimate.'; focus = $('email'); }
+    else if (!$('timeline').value) { err = 'Choose when you want to start.'; focus = $('timeline'); }
     $('err').textContent = err;
-    if (err) return;
+    if (err) { if (focus) { focus.focus(); } return; }
 
     var btn = $('submitBtn');
     btn.disabled = true; btn.textContent = 'Building your estimate…';
 
+    var qs = new URLSearchParams(location.search);
     var payload = {
       niche_id: NICHE,
       lead_type: state.type,
@@ -453,8 +687,8 @@
       consent_sms: $('consentSms').checked,
       consent_voice: $('consentVoice').checked,
       consent_text: [($('consentSms').checked ? $('consentSms').parentNode.innerText : ''), ($('consentVoice').checked ? $('consentVoice').parentNode.innerText : '')].filter(Boolean).join(' | ') + ' | Page: ' + location.href,
-      source_channel: new URLSearchParams(location.search).get('utm_source') || 'website',
-      source_post: new URLSearchParams(location.search).get('utm_content') || ''
+      source_channel: qs.get('utm_source') || 'website',
+      source_post: qs.get('utm_content') || ''
     };
 
     fetch(API + '/lead-intake', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
@@ -480,7 +714,9 @@
             ? "We just emailed you a copy and will text you shortly to book your free 15-minute backyard consultation."
             : "We just emailed you a copy. Reply to it with a few times that work, and we'll book your free 15-minute backyard consultation.";
         }
-        window.scrollTo({ top: $('estimate').offsetTop - 70, behavior: 'smooth' });
+        showBar();
+        $('estimate').scrollIntoView();
+        $('resultPanel').focus({ preventScroll: true });
       })
       .catch(function () {
         btn.disabled = false; btn.textContent = 'Get my estimate';
