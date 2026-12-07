@@ -1,0 +1,64 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,62,&H00FFFFFF,&H00FFFFFF,&H002A1F0F,&H96000000,-1,0,0,0,100,100,0,0,1,5,3,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.34,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}This{\c&HFFFFFF&\fscx100\fscy100} is your
+Dialogue: 0,0:00:00.34,0:00:00.46,Cap,,0,0,0,,{\pos(360,610)}This {\c&H3AB0F0&\fscx108\fscy108}is{\c&HFFFFFF&\fscx100\fscy100} your
+Dialogue: 0,0:00:00.46,0:00:00.60,Cap,,0,0,0,,{\pos(360,610)}This is {\c&H3AB0F0&\fscx108\fscy108}your{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.60,0:00:01.02,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}backyard{\c&HFFFFFF&\fscx100\fscy100} in January
+Dialogue: 0,0:00:01.02,0:00:01.13,Cap,,0,0,0,,{\pos(360,610)}backyard {\c&H3AB0F0&\fscx108\fscy108}in{\c&HFFFFFF&\fscx100\fscy100} January
+Dialogue: 0,0:00:01.13,0:00:02.16,Cap,,0,0,0,,{\pos(360,610)}backyard in {\c&H3AB0F0&\fscx108\fscy108}January{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.87,0:00:03.18,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}Sign{\c&HFFFFFF&\fscx100\fscy100} this winter
+Dialogue: 0,0:00:03.18,0:00:03.37,Cap,,0,0,0,,{\pos(360,610)}Sign {\c&H3AB0F0&\fscx108\fscy108}this{\c&HFFFFFF&\fscx100\fscy100} winter
+Dialogue: 0,0:00:03.37,0:00:03.88,Cap,,0,0,0,,{\pos(360,610)}Sign this {\c&H3AB0F0&\fscx108\fscy108}winter{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.88,0:00:04.08,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}and{\c&HFFFFFF&\fscx100\fscy100} it could
+Dialogue: 0,0:00:04.08,0:00:04.18,Cap,,0,0,0,,{\pos(360,610)}and {\c&H3AB0F0&\fscx108\fscy108}it{\c&HFFFFFF&\fscx100\fscy100} could
+Dialogue: 0,0:00:04.18,0:00:04.38,Cap,,0,0,0,,{\pos(360,610)}and it {\c&H3AB0F0&\fscx108\fscy108}could{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.38,0:00:04.57,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}look{\c&HFFFFFF&\fscx100\fscy100} like this
+Dialogue: 0,0:00:04.57,0:00:04.75,Cap,,0,0,0,,{\pos(360,610)}look {\c&H3AB0F0&\fscx108\fscy108}like{\c&HFFFFFF&\fscx100\fscy100} this
+Dialogue: 0,0:00:04.75,0:00:04.96,Cap,,0,0,0,,{\pos(360,610)}look like {\c&H3AB0F0&\fscx108\fscy108}this{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.96,0:00:05.12,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}by{\c&HFFFFFF&\fscx100\fscy100} summer
+Dialogue: 0,0:00:05.12,0:00:06.02,Cap,,0,0,0,,{\pos(360,610)}by {\c&H3AB0F0&\fscx108\fscy108}summer{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.90,0:00:08.18,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}A{\c&HFFFFFF&\fscx100\fscy100} modern concrete
+Dialogue: 0,0:00:08.18,0:00:08.53,Cap,,0,0,0,,{\pos(360,610)}A {\c&H3AB0F0&\fscx108\fscy108}modern{\c&HFFFFFF&\fscx100\fscy100} concrete
+Dialogue: 0,0:00:08.53,0:00:08.98,Cap,,0,0,0,,{\pos(360,610)}A modern {\c&H3AB0F0&\fscx108\fscy108}concrete{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.98,0:00:09.56,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}pool{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.56,0:00:09.84,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}built{\c&HFFFFFF&\fscx100\fscy100} in about
+Dialogue: 0,0:00:09.84,0:00:09.94,Cap,,0,0,0,,{\pos(360,610)}built {\c&H3AB0F0&\fscx108\fscy108}in{\c&HFFFFFF&\fscx100\fscy100} about
+Dialogue: 0,0:00:09.94,0:00:10.22,Cap,,0,0,0,,{\pos(360,610)}built in {\c&H3AB0F0&\fscx108\fscy108}about{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.22,0:00:10.51,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}six{\c&HFFFFFF&\fscx100\fscy100} weeks after
+Dialogue: 0,0:00:10.51,0:00:10.77,Cap,,0,0,0,,{\pos(360,610)}six {\c&H3AB0F0&\fscx108\fscy108}weeks{\c&HFFFFFF&\fscx100\fscy100} after
+Dialogue: 0,0:00:10.77,0:00:11.06,Cap,,0,0,0,,{\pos(360,610)}six weeks {\c&H3AB0F0&\fscx108\fscy108}after{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.06,0:00:11.77,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}permits{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.77,0:00:12.15,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}Starting{\c&HFFFFFF&\fscx100\fscy100} at fifty-eight
+Dialogue: 0,0:00:12.15,0:00:12.29,Cap,,0,0,0,,{\pos(360,610)}Starting {\c&H3AB0F0&\fscx108\fscy108}at{\c&HFFFFFF&\fscx100\fscy100} fifty-eight
+Dialogue: 0,0:00:12.29,0:00:12.87,Cap,,0,0,0,,{\pos(360,610)}Starting at {\c&H3AB0F0&\fscx108\fscy108}fifty-eight{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:12.87,0:00:13.96,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}thousand{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.80,0:00:16.29,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}Summer{\c&HFFFFFF&\fscx100\fscy100} pools get
+Dialogue: 0,0:00:16.29,0:00:16.58,Cap,,0,0,0,,{\pos(360,610)}Summer {\c&H3AB0F0&\fscx108\fscy108}pools{\c&HFFFFFF&\fscx100\fscy100} get
+Dialogue: 0,0:00:16.58,0:00:16.75,Cap,,0,0,0,,{\pos(360,610)}Summer pools {\c&H3AB0F0&\fscx108\fscy108}get{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.75,0:00:17.09,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}planned{\c&HFFFFFF&\fscx100\fscy100} now
+Dialogue: 0,0:00:17.09,0:00:17.80,Cap,,0,0,0,,{\pos(360,610)}planned {\c&H3AB0F0&\fscx108\fscy108}now{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.35,0:00:18.64,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}Tap{\c&HFFFFFF&\fscx100\fscy100} the link
+Dialogue: 0,0:00:18.64,0:00:18.76,Cap,,0,0,0,,{\pos(360,610)}Tap {\c&H3AB0F0&\fscx108\fscy108}the{\c&HFFFFFF&\fscx100\fscy100} link
+Dialogue: 0,0:00:18.76,0:00:18.96,Cap,,0,0,0,,{\pos(360,610)}Tap the {\c&H3AB0F0&\fscx108\fscy108}link{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.96,0:00:19.05,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}in{\c&HFFFFFF&\fscx100\fscy100} our bio
+Dialogue: 0,0:00:19.05,0:00:19.19,Cap,,0,0,0,,{\pos(360,610)}in {\c&H3AB0F0&\fscx108\fscy108}our{\c&HFFFFFF&\fscx100\fscy100} bio
+Dialogue: 0,0:00:19.19,0:00:19.70,Cap,,0,0,0,,{\pos(360,610)}in our {\c&H3AB0F0&\fscx108\fscy108}bio{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.70,0:00:19.91,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}and{\c&HFFFFFF&\fscx100\fscy100} see your
+Dialogue: 0,0:00:19.91,0:00:20.07,Cap,,0,0,0,,{\pos(360,610)}and {\c&H3AB0F0&\fscx108\fscy108}see{\c&HFFFFFF&\fscx100\fscy100} your
+Dialogue: 0,0:00:20.07,0:00:20.21,Cap,,0,0,0,,{\pos(360,610)}and see {\c&H3AB0F0&\fscx108\fscy108}your{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.21,0:00:20.51,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}price{\c&HFFFFFF&\fscx100\fscy100} in about
+Dialogue: 0,0:00:20.51,0:00:20.62,Cap,,0,0,0,,{\pos(360,610)}price {\c&H3AB0F0&\fscx108\fscy108}in{\c&HFFFFFF&\fscx100\fscy100} about
+Dialogue: 0,0:00:20.62,0:00:20.87,Cap,,0,0,0,,{\pos(360,610)}price in {\c&H3AB0F0&\fscx108\fscy108}about{\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.87,0:00:20.94,Cap,,0,0,0,,{\pos(360,610)}{\c&H3AB0F0&\fscx108\fscy108}a{\c&HFFFFFF&\fscx100\fscy100} minute
+Dialogue: 0,0:00:20.94,0:00:21.82,Cap,,0,0,0,,{\pos(360,610)}a {\c&H3AB0F0&\fscx108\fscy108}minute{\c&HFFFFFF&\fscx100\fscy100}
